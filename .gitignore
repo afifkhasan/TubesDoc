@@ -1,0 +1,15 @@
+# Code::Blocks build artifacts and local IDE files
+bin/
+obj/
+*.depend
+*.layout
+
+# Compiled binaries and object files
+*.exe
+*.o
+*.out
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
